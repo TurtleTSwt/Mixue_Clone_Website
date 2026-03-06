@@ -1,0 +1,231 @@
+.product-detail-page {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.08);
+            display: flex;
+            flex-wrap: wrap; /* Cho phép xuống dòng trên màn hình nhỏ */
+            gap: 30px;
+        }
+
+        .product-detail-left {
+            flex: 1; /* Chiếm phần còn lại */
+            min-width: 300px; /* Đảm bảo đủ rộng */
+            text-align: center;
+        }
+
+        .product-detail-left img {
+            width: 100%;
+            max-width: 450px; /* Kích thước tối đa cho ảnh */
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .product-detail-right {
+            flex: 1.5; /* Chiếm nhiều không gian hơn */
+            min-width: 350px; /* Đảm bảo đủ rộng */
+        }
+
+        .product-detail-right h1 {
+            font-size: 2.8em;
+            color: #d40000;
+            margin-bottom: 10px;
+        }
+
+        .product-price-info {
+            font-size: 1.8em;
+            color: #555;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .product-price-info .price-value {
+            color: #d40000;
+        }
+
+        .product-description {
+            line-height: 1.8;
+            color: #474646;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .product-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+        .product-actions input[type="number"] {
+            width: 70px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 1.1em;
+        }
+
+        .product-actions button {
+            background-color: #d40000;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+            white-space: nowrap; /* Ngăn nút bị xuống dòng */
+        }
+
+        .product-actions button:hover {
+            background-color: #a00000;
+        }
+
+        .product-meta {
+            font-size: 0.95em;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+            margin-top: 20px;
+        }
+
+        .product-meta span {
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Phần đánh giá */
+        .reviews-section {
+            width: 100%;
+            padding: 20% 20% 5%;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+        }
+
+        .reviews-section h2 {
+            font-size: 2em;
+            color: #d40000;
+            margin-bottom: 20px;
+        }
+
+        .review-form-container {
+            background-color: #fdfdfd;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+        }
+
+        .review-form-container h3 {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .review-form-container p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .review-form-container label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .review-form-container input[type="email"],
+        .review-form-container textarea {
+            width: calc(100% - 22px); /* Trừ padding */
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .review-form-container textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .review-form-container .rating-stars {
+            font-size: 1.5em;
+            color: #ccc; /* Màu sao chưa chọn */
+            cursor: pointer;
+        }
+        .review-form-container .rating-stars .fa-star.selected {
+            color: #ffcc00; /* Màu sao đã chọn */
+        }
+
+        .review-form-container button {
+            background-color: #d40000;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+        }
+        .review-form-container button:hover {
+            background-color: #a00000;
+        }
+
+        /* CSS cho thông báo lỗi */
+        .no-product-message {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.08);
+            text-align: center;
+            display: none; /* Mặc định ẩn, sẽ được JS hiển thị khi cần */
+        }
+        .no-product-message p {
+            font-size: 1.5em;
+            color: #d40000;
+            margin-bottom: 20px;
+        }
+        .no-product-message a {
+            color: #007bff;
+            text-decoration: none;
+            font-size: 1.1em;
+        }
+        .no-product-message a:hover {
+            text-decoration: underline;
+        }
+
+        /* CSS cho số lượng giỏ hàng trên icon */
+        .cart {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .cart a {
+            color: #f30303;
+            text-decoration: none;
+            font-size: 1.5em;
+            position: relative;
+        }
+
+        .cart-count {
+            background-color: #424141;
+            color: white;
+            border-radius: 50%;
+            padding: 2px 6px;
+            font-size: 0.7em;
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            min-width: 20px;
+            text-align: center;
+            line-height: 1;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }

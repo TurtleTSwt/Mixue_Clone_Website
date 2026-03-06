@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+
+main {
+    margin: 100px auto 10% auto; /* margin trên 100px để tránh header, dưới 60px dành cho footer */
+    max-width: 1200px;  /* để phần giỏ hàng nằm giữa màn hình */
+    padding: 20px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border-bottom: 2px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+#thanhtoan {
+    /* Màu nền chính thức của nút đặt hàng */
+    background-color: #f44336; /* Màu đỏ Mixue */
+    color: #fff; /* Chữ màu trắng */
+    border: none; /* Không có viền */
+    padding: 15px 30px; /* Tăng padding để nút lớn hơn */
+    border-radius: 8px; /* Bo tròn góc */
+    font-size: 1.2em; /* Kích thước chữ lớn hơn */
+    font-weight: bold; /* Chữ in đậm */
+    cursor: pointer; /* Thay đổi con trỏ khi di chuột */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease; /* Hiệu ứng chuyển động mượt mà */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Đổ bóng nhẹ */
+    width: 100%; /* Chiếm toàn bộ chiều rộng của khối cha */
+    margin-top: 25px; /* Khoảng cách với tổng tiền */
+    text-transform: uppercase; /* Chuyển chữ thành in hoa */
+    letter-spacing: 1px; /* Khoảng cách giữa các chữ cái */
+}
+
+#thanhtoan:hover {
+    background-color: #d32f2f;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); 
+}
+
+#thanhtoan:active {
+    background-color: #c62828;
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.cart-container h1{
+    font-weight: bold;
+    font-size: 100;
+    padding-bottom: 2%;
+}
+.cart-total{
+    font-weight: bold;
+    padding: 2%;
+}
+
+

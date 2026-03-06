@@ -1,0 +1,110 @@
+.checkout-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: justify;
+}
+
+.checkout-container h1 {
+  text-align: center;
+  color: red;
+}
+
+form label {
+  display: block;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#cart-summary {
+  margin-top: 30px;
+  text-align: justify;
+}
+
+#cart-items {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-item span {
+  flex: 1;
+  word-break: break-word;
+}
+
+.cart-item .item-name {
+  font-weight: bold;
+}
+
+.cart-item .item-quantity,
+.cart-item .item-total {
+  text-align: center;
+}
+
+#total-price-display {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: right;
+}
+
+.back-to-cart-button {
+  display: inline-block;
+  margin-top: 15px;
+  color: #ff4d4f;
+  text-decoration: none;
+  font-weight: bold;
+}
+.checkout-container textarea{
+  resize: vertical ;
+  min-height: 100px;
+  max-height: 100px;
+}
+.quayve a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #ff4d4f;
+  text-decoration: none;
+  font-weight: bold;
+}
+.quayve a:hover  {
+  transition: ease-in-out 0.2s; 
+  color: darkgoldenrod;
+}
+.camon p {
+  text-align: right;
+}
