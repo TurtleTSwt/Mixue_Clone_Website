@@ -1,29 +1,28 @@
 
 document.addEventListener('DOMContentLoaded', () => {
-    renderCartItems(); // Gọi hàm hiển thị giỏ hàng khi DOM đã tải xong
-    updateCartIconQuantity(); // Đảm bảo số lượng giỏ hàng trên icon được cập nhật khi trang giỏ hàng tải
+    renderCartItems();
+    updateCartIconQuantity();
 });
 
 function renderCartItems() {
-    const cart = getCart(); // Lấy giỏ hàng từ localStorage (hàm từ cart-functions.js)
-    const cartItemsBody = document.getElementById('cart-items'); // tbody của bảng
+    const cart = getCart();
+    const cartItemsBody = document.getElementById('cart-items');
     const emptyCartMessage = document.getElementById('empty-cart-message');
     const cartSummary = document.getElementById('cart-summary');
-    const cartTable = document.getElementById('cart-table'); // Lấy bảng giỏ hàng
+    const cartTable = document.getElementById('cart-table');
     const totalPriceElement = document.getElementById('total-price');
 
-    // Xóa nội dung cũ
     cartItemsBody.innerHTML = '';
 
     if (cart.length === 0) {
         if (emptyCartMessage) emptyCartMessage.style.display = 'block';
         if (cartSummary) cartSummary.style.display = 'none';
-        if (cartTable) cartTable.style.display = 'none'; // Ẩn bảng nếu giỏ hàng trống
+        if (cartTable) cartTable.style.display = 'none';
         return;
     } else {
         if (emptyCartMessage) emptyCartMessage.style.display = 'none';
         if (cartSummary) cartSummary.style.display = 'block';
-        if (cartTable) cartTable.style.display = 'table'; // Hiển thị bảng nếu có sản phẩm
+        if (cartTable) cartTable.style.display = 'table';
     }
 
     let totalCartPrice = 0;
@@ -53,7 +52,6 @@ function renderCartItems() {
         totalPriceElement.textContent = formatCurrency(totalCartPrice);
     }
 
-    // Gắn sự kiện cho các nút sau khi các phần tử được render
     document.querySelectorAll('.increase-quantity-btn').forEach(button => {
         button.addEventListener('click', (e) => {
             const id = e.target.dataset.id;
@@ -83,20 +81,20 @@ function changeQuantity(id, delta) {
     if (itemIndex > -1) {
         cart[itemIndex].quantity += delta;
         if (cart[itemIndex].quantity <= 0) {
-            cart.splice(itemIndex, 1); // Xóa sản phẩm nếu số lượng về 0 hoặc âm
+            cart.splice(itemIndex, 1);
         }
-        saveCart(cart); // Lưu thay đổi
-        renderCartItems(); // Render lại giao diện
-        updateCartIconQuantity(); // Cập nhật số lượng trên icon
+        saveCart(cart);
+        renderCartItems();
+        updateCartIconQuantity();
     }
 }
 
 function removeItemFromCart(id) {
     let cart = getCart();
-    cart = cart.filter(item => item.id !== id); // Lọc bỏ sản phẩm có ID này
-    saveCart(cart); // Lưu thay đổi
-    renderCartItems(); // Render lại giao diện
-    updateCartIconQuantity(); // Cập nhật số lượng trên icon
+    cart = cart.filter(item => item.id !== id);
+    saveCart(cart);
+    renderCartItems();
+    updateCartIconQuantity();
 }
 document.getElementById('thanhtoan')?.addEventListener('click', () => {
     const cart = getCart();
